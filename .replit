@@ -1,0 +1,5 @@
+[deployment]
+run = ["gunicorn", "main:app", "--bind", "0.0.0.0:5000", "--timeout", "600"]
+
+[env]
+PORT = "5000"

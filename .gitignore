@@ -1,0 +1,4 @@
+generated_videos/
+__pycache__/
+*.pyc
+.env
